@@ -48,7 +48,11 @@
         resultados: "[Qué se logró o aprendió]",
         reflexion: "[Reflexión personal breve sobre esta unidad]",
         pdfs: [
-          // { name: "Introduccion_ComputoNube.pdf", path: "pdfs/Introduccion_ComputoNube.pdf" }
+          { name: "Actividad-1.2-EJSF.pdf", path: "src/pdf/Unidad1/Actividad-1.2-EJSF.pdf" },
+          { name: "Actividad-1.3-EJSF.pdf", path: "src/pdf/Unidad1/Actividad-1.3-EJSF.pdf" },
+          { name: "Actividad 1.4 Tipos de Servcicio.pdf", path: "src/pdf/Unidad1/Actividad%201.4%20Tipos%20de%20Servcicio.pdf" },
+          { name: "1.5  EJSF.pdf", path: "src/pdf/Unidad1/1.5%20%20EJSF.pdf" },
+          { name: "1.6 Mapa mental EJSF.pdf", path: "src/pdf/Unidad1/1.6%20Mapa%20mental%20EJSF.pdf" }
         ],
         videoUrl: ""
       },
@@ -59,12 +63,18 @@
         description: "Video de 3 minutos recorriendo la plataforma, renta del servidor Ubuntu 24 LTS gratuito y despliegue de la aplicación web de prueba.",
         resultados: "[Qué se logró o aprendió]",
         reflexion: "[Reflexión personal breve]",
-        pdfs: [],
+        pdfs: [
+          { name: "2.1 Explorar servicios aws.pdf", path: "src/pdf/Unidad2/2.1%20Explorar%20servicios%20aws.pdf" },
+          { name: "2.2 Explorar Goolge Cloud.pdf", path: "src/pdf/Unidad2/2.2%20Explorar%20Goolge%20Cloud.pdf" },
+          { name: "2.3 Explorar plataforma MS Azure.pdf", path: "src/pdf/Unidad2/2.3%20Explorar%20plataforma%20MS%20Azure.pdf" },
+          { name: "AWS-EJSF.pdf", path: "src/pdf/Unidad2/AWS-EJSF.pdf" },
+          { name: "Microsoft Azure.pdf", path: "src/pdf/Unidad2/Microsoft%20Azure.pdf" }
+        ],
         videoUrl: ""
       },
       {
         label: "Unidad 3",
-        title: "Exploración de Microsoft Azure",
+        title: "---",
         date: "",
         description: "Video de 3 minutos recorriendo la plataforma, renta del servidor Ubuntu 24 LTS gratuito y despliegue de la aplicación web de prueba.",
         resultados: "[Qué se logró o aprendió]",
@@ -74,7 +84,7 @@
       },
       {
         label: "Unidad 4",
-        title: "[Tema de la unidad 4]",
+        title: "---",
         date: "",
         description: "[Descripción de la actividad]",
         resultados: "[Qué se logró o aprendió]",
@@ -84,7 +94,7 @@
       },
       {
         label: "Unidad 5",
-        title: "[Tema de la unidad 5]",
+        title: "---",
         date: "",
         description: "[Descripción de la actividad]",
         resultados: "[Qué se logró o aprendió]",
