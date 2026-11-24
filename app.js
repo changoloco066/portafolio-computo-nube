@@ -74,22 +74,33 @@
       },
       {
         label: "Unidad 3",
-        title: "---",
+        title: "Consideraciones para el desarrollo",
         date: "",
-        description: "Video de 3 minutos recorriendo la plataforma, renta del servidor Ubuntu 24 LTS gratuito y despliegue de la aplicación web de prueba.",
+        description: "Prácticas sobre las consideraciones para el desarrollo en la nube: uso de contenedores con Docker, migración de Windows a Ubuntu Server y exploración de Azure Maps.",
         resultados: "[Qué se logró o aprendió]",
         reflexion: "[Reflexión personal breve]",
-        pdfs: [],
+        pdfs: [
+          { name: "AzureMaps.pdf", path: "src/pdf/Unidad3/AzureMaps.pdf" },
+          { name: "Práctica Windows a Ubuntu Server con Dockers.pdf", path: "src/pdf/Unidad3/Pr%C3%A1ctica%20Windows%20a%20Ubuntu%20Server%20con%20Dockers.pdf" },
+          { name: "Doquerizacion.pdf", path: "src/pdf/Unidad3/Doquerizacion.pdf" }
+        ],
         videoUrl: ""
       },
       {
         label: "Unidad 4",
-        title: "---",
+        title: "Seguridad",
         date: "",
-        description: "[Descripción de la actividad]",
+        description: "Prácticas de seguridad en la nube y en servidores web: endurecimiento de Apache, escalada de privilegios, inyección SQL, análisis de tráfico con Wireshark y protección de archivos en la nube.",
         resultados: "[Qué se logró o aprendió]",
         reflexion: "[Reflexión personal breve]",
-        pdfs: [],
+        pdfs: [
+          { name: "Seguridad en servidor web Apache 2.pdf", path: "src/pdf/Unidad4/Seguridad_en_servidor_web_Apache_2.pdf" },
+          { name: "Práctica seguridad: escalada de privilegios.pdf", path: "src/pdf/Unidad4/Pr%C3%A1ctica_seguridad_escalada_de_privilegios.pdf" },
+          { name: "Práctica ¿Quién protege mis archivos en la nube?.pdf", path: "src/pdf/Unidad4/Pr%C3%A1ctica%20%C2%BFQui%C3%A9n%20protege%20mis%20archivos%20en%20la%20nube.pdf" },
+          { name: "4.2 Demostrar la Inyección SQL.pdf", path: "src/pdf/Unidad4/4_2_Demostrar_la_Inyeccion_SQL.pdf" },
+          { name: "4.4 Encontrar la contraseña overthewire.pdf", path: "src/pdf/Unidad4/4.4_Encontrar_la_contrase%C3%B1a_overthewire.pdf" },
+          { name: "4.10 Análisis de tráfico de red con Wireshark.pdf", path: "src/pdf/Unidad4/4.10_Analisis_de_trafico_de_red_con_Wireshark.pdf" }
+        ],
         videoUrl: ""
       },
       {
