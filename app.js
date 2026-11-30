@@ -50,7 +50,8 @@
           - pdfs: arreglo de {name, path}. Coloca los PDFs en la carpeta /pdfs
             y aquí solo referencia el nombre de archivo.
           - videoUrl: "" mientras no lo tengas. Acepta link de YouTube embed
-            (https://www.youtube.com/embed/XXXX) o un .mp4 en /videos.
+            (https://www.youtube.com/embed/XXXX) o un .mp4 en src/mp4
+            (codifica los espacios como %20).
           - showVideo: true solo en las unidades que llevan video.
        ===================================================================== */
     const UNITS = [
@@ -94,12 +95,13 @@
         description: "Prácticas sobre las consideraciones para el desarrollo en la nube: uso de contenedores con Docker, migración de Windows a Ubuntu Server y exploración de Azure Maps.",
         resultados: "Se estudiaron los conceptos de virtualización y dockerización, y se construyó una imagen Docker con Nginx y una página web propia. La imagen se exportó como archivo TAR y se cargó en una máquina virtual Ubuntu Server, donde el contenedor sirvió la página en el puerto 8080; se comprobó que el ID y la plataforma de la imagen coincidían con los del origen y que, al detener el contenedor de Windows, el de Ubuntu seguía respondiendo. También se revisó una herramienta de Azure para la gestión de bases de datos.",
         reflexion: "La práctica me mostró que lo que se traslada entre equipos es la imagen, no un contenedor encendido, y que cada motor Docker administra sus propios contenedores de forma independiente. Aprendí a resolver problemas reales de puertos y redes con el reenvío en VirtualBox, y a verificar la reproducibilidad comparando el ID y la arquitectura de la imagen.",
+        showVideo: true,
         pdfs: [
           { name: "AzureMaps.pdf", path: "src/pdf/Unidad3/AzureMaps.pdf" },
           { name: "Práctica Windows a Ubuntu Server con Dockers.pdf", path: "src/pdf/Unidad3/Pr%C3%A1ctica%20Windows%20a%20Ubuntu%20Server%20con%20Dockers.pdf" },
           { name: "Doquerizacion.pdf", path: "src/pdf/Unidad3/Doquerizacion.pdf" }
         ],
-        videoUrl: ""
+        videoUrl: "src/mp4/2026-10-03%2018-14-31.mp4"
       },
       {
         label: "Unidad 4",
@@ -116,6 +118,16 @@
           { name: "4.4 Encontrar la contraseña overthewire.pdf", path: "src/pdf/Unidad4/4.4_Encontrar_la_contrase%C3%B1a_overthewire.pdf" },
           { name: "4.10 Análisis de tráfico de red con Wireshark.pdf", path: "src/pdf/Unidad4/4.10_Analisis_de_trafico_de_red_con_Wireshark.pdf" }
         ],
+        videoUrl: ""
+      },
+      {
+        label: "Unidad 5",
+        title: "Diseño y Desarrollo de una aplicación informática en la nube",
+        date: "",
+        description: "Actividad final: diseño y desarrollo de una aplicación informática en la nube.",
+        resultados: "[Pendiente: qué se logró o aprendió]",
+        reflexion: "[Pendiente: reflexión personal breve sobre esta unidad]",
+        pdfs: [],
         videoUrl: ""
       },
     ];
