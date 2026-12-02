@@ -127,7 +127,9 @@
         description: "Actividad final: diseño y desarrollo de una aplicación informática en la nube.",
         resultados: "[Pendiente: qué se logró o aprendió]",
         reflexion: "[Pendiente: reflexión personal breve sobre esta unidad]",
-        pdfs: [],
+        pdfs: [
+          { name: "5.1 Despliegue de aplicación CRUD en la nube.pdf", path: "src/pdf/Unidad5/5.1%20Despliegue%20de%20aplicaci%C3%B3n%20CRUD%20en%20la%20nube.pdf" }
+        ],
         videoUrl: ""
       },
     ];
